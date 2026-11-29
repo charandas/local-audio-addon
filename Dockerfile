@@ -22,8 +22,8 @@ FROM ${BUILD_FROM} AS build
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
-ARG SENDSPIN_CLI_REF=v0.3.0
-ARG SENDSPIN_CLI_SHA=bc0551c6f0c29ee1a773c4ea730bb20b71992a8a
+ARG SENDSPIN_CLI_REF=v0.4.0
+ARG SENDSPIN_CLI_SHA=45ff8b00e72ad1572a39e6e8ce21891748ab7d9e
 
 # PortAudio is deliberately absent: the route it takes to a Linux sound card is
 # ALSA, which this image already has, so it would be a second way to reach the
